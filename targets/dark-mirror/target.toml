@@ -1,0 +1,14 @@
+# Bend Studio Cosmos Engine Target Profile: Syphon Filter: Dark Mirror (USA)
+disc_id = "UCUS98641"
+title = "Syphon Filter: Dark Mirror"
+boot_path = "PSP_GAME/SYSDIR/BOOT.BIN"
+base_addr = 0x08804000
+cpu_mhz = 266
+has_havok = false
+has_underwater = false
+external_prx = []
+
+# Embedded .TDX texture asset inside .text (must NOT be lifted as MIPS instructions)
+exclude_code_ranges = [
+    "0x396780..0x397ce0"
+]

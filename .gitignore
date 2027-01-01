@@ -1,0 +1,34 @@
+# Game files and everything made from them
+*.iso
+*.cso
+*.7z
+*.zip
+*.[bB][iI][nN]
+*.[pP][rR][xX]
+*.[hH][oO][gG]
+*.[hH][gG][zZ]
+*.[pP][mM][fF]
+*.[aA][tT]3
+*.[sS][kK][xX]
+*.[tT][dD][xX]
+*.[sS][fF][oO]
+/generated/
+/mods/
+/ms0/
+
+# Build output and local files
+/build*/
+/out/
+.vs/
+.vscode/
+CMakeUserPresets.json
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+*.log
+sfdm_launcher.ini
+/sf_dark_mirror_v*/

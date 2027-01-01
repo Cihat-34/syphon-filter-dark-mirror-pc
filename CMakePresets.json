@@ -1,0 +1,51 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "win-x64-ninja-release",
+      "displayName": "Windows x64 Clang64 Ninja (Release)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_C_COMPILER": "C:/msys64/clang64/bin/clang.exe",
+        "CMAKE_CXX_COMPILER": "C:/msys64/clang64/bin/clang++.exe"
+      }
+    },
+    {
+      "name": "win-x64-ninja-debug",
+      "displayName": "Windows x64 Clang64 Ninja (Debug)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_C_COMPILER": "C:/msys64/clang64/bin/clang.exe",
+        "CMAKE_CXX_COMPILER": "C:/msys64/clang64/bin/clang++.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "win-x64-ninja-release",
+      "configurePreset": "win-x64-ninja-release"
+    },
+    {
+      "name": "win-x64-ninja-debug",
+      "configurePreset": "win-x64-ninja-debug"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "win-x64-ninja-release",
+      "configurePreset": "win-x64-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

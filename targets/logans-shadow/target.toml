@@ -1,0 +1,12 @@
+# Bend Studio Cosmos Engine Target Profile: Syphon Filter: Logan's Shadow (USA)
+disc_id = "UCUS98606"
+title = "Syphon Filter: Logan's Shadow"
+boot_path = "PSP_GAME/SYSDIR/BOOT.BIN"
+base_addr = 0x08804000
+cpu_mhz = 333
+has_havok = true
+has_underwater = true
+external_prx = [
+    "PSP_GAME/USRDIR/LS.PRX"
+]
+exclude_code_ranges = []

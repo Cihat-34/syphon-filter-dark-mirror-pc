@@ -1,0 +1,32 @@
+name: Bug report / Hata bildirimi
+description: Something is broken / Bir şey bozuk
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach an ISO or game files. / ISO ya da oyun dosyası ekleme.
+  - type: input
+    id: version
+    attributes: {label: Version / Sürüm, placeholder: v0.5.3-beta}
+    validations: {required: true}
+  - type: input
+    id: mission
+    attributes: {label: Mission or screen / Görev ya da ekran, placeholder: 'Episode 1, mission 2'}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what did you do before? / Ne oldu, öncesinde ne yaptın?
+      description: Add a screenshot or video. For subtitles, write the sentence. / Görüntü ekle. Altyazıysa cümleyi yaz.
+    validations: {required: true}
+  - type: dropdown
+    id: repeat
+    attributes: {label: Does it happen every time? / Her seferinde oluyor mu?, options: [Every time / Her zaman, Sometimes / Bazen, Once / Bir kez]}
+    validations: {required: true}
+  - type: input
+    id: pc
+    attributes: {label: Graphics card and Windows version / Ekran kartı ve Windows sürümü}
+    validations: {required: true}
+  - type: input
+    id: settings
+    attributes: {label: 'Resolution, controls, mods / Çözünürlük, kontrol, yamalar'}
