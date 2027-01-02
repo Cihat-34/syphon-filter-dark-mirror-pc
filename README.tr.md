@@ -14,7 +14,7 @@ Remaster değildir: oyun özgün hâli gibi görünür ve oynanır.
 
 - PSP'nin özgün çözünürlüğünden 4K'ya kadar, pencere ya da tam ekran
 - Klavye ve fare ya da gamepad için modern kontroller, istersen özgün PSP kontrolleri
-- Gamepad için kapatılabilen nişan yardımı
+- Fare ve gamepad için kapatılabilen nişan yardımı
 - Kullandığın aygıta göre değişen tuş simgeleri: klavye, Xbox, PlayStation
 - Ara sahne videoları ve oyun içi konuşmalar
 - ISO'ya dokunmadan oyun dosyalarını değiştiren `mods` klasörü
@@ -52,6 +52,10 @@ Oyundan üretilen C++ kodu depoda **yoktur**, onu kendi ISO'ndan sen üretirsin.
 ## Hata bildirmek
 
 Yeni bir issue aç ve formu doldur: sürüm, görev, ne yaptığın, ekran görüntüsü. ISO ya da oyun dosyası ekleme.
+
+## Teşekkür
+
+Portu test edip hataları bulmama yardım eden [whitecrow24](https://github.com/whitecrow24)'e teşekkürler.
 
 ## Lisans
 

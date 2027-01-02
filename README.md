@@ -14,7 +14,7 @@ It is not an emulator with a game profile, and it is not a remaster: the game lo
 
 - Resolutions from the PSP original up to 4K, windowed or full screen
 - Modern controls for keyboard and mouse or gamepad, or the original PSP controls
-- Aim assist for gamepads, can be switched off
+- Aim assist for mouse and gamepad, can be switched off
 - Button prompts that follow the device in use: keyboard, Xbox or PlayStation
 - Cutscene videos and in-game speech
 - `mods` folder for replacing game files without touching the ISO
@@ -85,6 +85,10 @@ Never commit `generated/`: it is derived from the game.
 ## Reporting bugs
 
 Open an issue and fill in the form: version, mission, what you did, a screenshot. Never attach an ISO or game files.
+
+## Thanks
+
+Thanks to [whitecrow24](https://github.com/whitecrow24) for testing the port and helping me find its bugs.
 
 ## License
 
