@@ -88,7 +88,7 @@ Open an issue and fill in the form: version, mission, what you did, a screenshot
 
 ## Thanks
 
-Thanks to [whitecrow24](https://github.com/whitecrow24) for testing the port and helping me find its bugs.
+Thanks to whitecrow24 (Discord) for testing the port and helping me find its bugs.
 
 ## License
 

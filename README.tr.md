@@ -55,7 +55,7 @@ Yeni bir issue aç ve formu doldur: sürüm, görev, ne yaptığın, ekran gör�
 
 ## Teşekkür
 
-Portu test edip hataları bulmama yardım eden [whitecrow24](https://github.com/whitecrow24)'e teşekkürler.
+Portu test edip hataları bulmama yardım eden whitecrow24'e (Discord) teşekkürler.
 
 ## Lisans
 
