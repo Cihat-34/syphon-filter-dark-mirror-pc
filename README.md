@@ -86,6 +86,10 @@ Never commit `generated/`: it is derived from the game.
 
 Open an issue and fill in the form: version, mission, what you did, a screenshot. Never attach an ISO or game files.
 
+## Contact
+
+Questions? Discord: `hz.sago_`, or join the [Patriots Çeviri server](https://discord.gg/acQQ8VuuPd) (mostly Turkish). Please report bugs as issues, so that everyone can see them.
+
 ## Thanks
 
 Thanks to whitecrow24 (Discord) for testing the port and helping me find its bugs.

@@ -53,6 +53,10 @@ Oyundan üretilen C++ kodu depoda **yoktur**, onu kendi ISO'ndan sen üretirsin.
 
 Yeni bir issue aç ve formu doldur: sürüm, görev, ne yaptığın, ekran görüntüsü. ISO ya da oyun dosyası ekleme.
 
+## İletişim
+
+Sorular için Discord: `hz.sago_` ya da [Patriots Çeviri sunucusu](https://discord.gg/acQQ8VuuPd). Hataları lütfen issue olarak bildir, böylece herkes görebilir.
+
 ## Teşekkür
 
 Portu test edip hataları bulmama yardım eden whitecrow24'e (Discord) teşekkürler.
